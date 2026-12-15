@@ -1,0 +1,4 @@
+days,buyers,observed_returns,eligible,eligible_returns,naive_pct,mature_pct
+30,4338,812,4086,778,18.72,19.04
+60,4338,1456,3741,1314,33.56,35.12
+90,4338,1831,3370,1533,42.21,45.49

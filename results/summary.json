@@ -1,0 +1,35 @@
+{
+  "last_purchase": "2011-12-09",
+  "purchase_days": 16763,
+  "qualifying_lines": 397884,
+  "source_lines": 541909,
+  "windows": [
+    {
+      "buyers": 4338,
+      "days": 30,
+      "eligible": 4086,
+      "eligible_returns": 778,
+      "mature_pct": 19.04,
+      "naive_pct": 18.72,
+      "observed_returns": 812
+    },
+    {
+      "buyers": 4338,
+      "days": 60,
+      "eligible": 3741,
+      "eligible_returns": 1314,
+      "mature_pct": 35.12,
+      "naive_pct": 33.56,
+      "observed_returns": 1456
+    },
+    {
+      "buyers": 4338,
+      "days": 90,
+      "eligible": 3370,
+      "eligible_returns": 1533,
+      "mature_pct": 45.49,
+      "naive_pct": 42.21,
+      "observed_returns": 1831
+    }
+  ]
+}
