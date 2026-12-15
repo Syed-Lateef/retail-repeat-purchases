@@ -1,44 +1,77 @@
-# How many customers came back within 90 days?
+# How many shoppers bought something again within 90 days?
 
-A customer who first orders a week before the dataset ends has only seven days to return. Treating that person as a 90-day non-returner makes the dashboard hard to interpret.
+## 1. The problem
 
-![Paired bars for the three repeat-purchase windows](results/chart.svg)
+An online shop wants to know how often a first sale leads to another purchase. The team looks at its sales records and asks **what percentage of customers came back within 90 days?**
 
-## What changed
+Imagine two shoppers. One bought something in January. The other placed their first order on 2 December. The sales file ends on 9 December.
 
-Of **4,338** identified buyers, **968** lacked a full 90-day observation window. Among the remaining **3,370**, **1,533** purchased on another date within 90 days. That puts the mature-cohort rate at **45.49%**, 3.28 percentage points above the all-buyer calculation.
+We can check a full 90 days for the January shopper. For the December shopper, we can see just seven days. If they haven't bought again by then, it's too early to say what they'll do over the next 83 days.
 
-| Days since first observed purchase | All buyers | Fully observed buyers | Repeat buyers in that group | Full-window rate |
-| ---: | ---: | ---: | ---: | ---: |
-| 30 | 18.72% | 4,086 | 778 | 19.04% |
-| 60 | 33.56% | 3,741 | 1,314 | 35.12% |
-| 90 | 42.21% | 3,370 | 1,533 | 45.49% |
+**How much does the answer change when every shopper gets the same amount of time to return?**
 
-**Dashboard recommendation.** Show mature cohorts by default, display the eligible count beside each rate and label newer cohorts as incomplete. Keep early repeaters from incomplete cohorts out of both the numerator and denominator.
+## 2. What's in the data?
 
-## How to audit the metric
+The public [UCI Online Retail dataset](https://doi.org/10.24432/C5BW33) contains **541,909 invoice lines** from a UK online retailer between 1 December 2010 and 9 December 2011.
 
-1. Read 541,909 invoice lines from the UK retailer. Keep 397,884 with customer ID, positive quantity and price, excluding cancellations.
-2. Collapse invoices to 16,763 unique customer-date pairs. Multiple orders on the first date count once. Use a SQL window function to find the second distinct purchase date.
-3. For each time horizon, require the first observed date plus that many calendar days to fall on or before 9 December 2011. Include purchases on the boundary day.
-4. Compare against all identified buyers using whatever follow-up is available. Inspect [monthly counts](results/cohorts.csv), [window totals](results/windows.csv), [quality checks](results/summary.json) and [SQL](cohorts.sql).
+Each row describes one item on an invoice. An order with a mug, a notebook and a pen can take up three rows even though the shopper checked out once.
 
-**Limits.** First observed purchase may be an existing customer's order. The measure counts positive purchases even if later refunded. Eligible populations vary with the horizon. Seasonality and changes in customer mix can contribute to the gap, so it cannot be attributed entirely to truncated follow-up.
+| Fields in the spreadsheet | What they tell us |
+| --- | --- |
+| `CustomerID` | Which purchases belong to the same shopper |
+| `InvoiceNo`, `InvoiceDate` | Which order an item belongs to, when it was placed and whether the invoice was a cancellation |
+| `Quantity`, `UnitPrice` | How many units were sold and how much each cost |
+| `StockCode`, `Description`, `Country` | What the shopper bought and their country. These details aren't needed to count return visits. |
 
-## Reproduce
+## 3. How I counted a repeat purchase
 
-Use Python 3.10+ from the repository root. The only external dependency is the Excel reader and its XML helper.
+1. **Keep purchases we can trace.** I removed cancellations, rows without a customer ID and items with zero or negative quantity or price. That left 397,884 invoice lines.
+2. **Count shopping days.** If someone placed two orders on Monday and another on Friday, Friday counts as their first return. I found 16,763 shopping days across 4,338 identified buyers.
+3. **Compare two ways of counting.** First, include everyone and count the returns visible before the file ends. Then include only shoppers whose first recorded purchase left at least 90 days to observe them.
+4. **Repeat for 30 and 60 days.** A shopper who comes back on the last day of each period still counts.
+
+Even if the December shopper returned after three days, I left them out of the full 90-day group. Including only December shoppers who came back quickly would push the rate up unfairly.
+
+## 4. What the code does
+
+[analyse.py](analyse.py) reads the Excel file and makes one entry per shopper per shopping day. [cohorts.sql](cohorts.sql) finds each shopper's first two purchase dates and checks how much time remains before the file ends. Python then divides the number who returned by the number of shoppers included in each comparison.
+
+<details>
+<summary>Run the analysis on macOS or Linux</summary>
+
+From the project folder, use Python 3.10 or newer. The first three commands create a separate Python environment and install the Excel reader. The last command runs the analysis.
 
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
 python analyse.py
-git diff --exit-code -- results
 ```
 
-The script checks the SHA-256 of the UCI download and caches it at `data/source.zip`. For offline use place the original archive there first. Only aggregate files are committed.
+The script downloads and checks the public ZIP, saves it at `data/source.zip` and rebuilds the files in `results/`. For offline use, place the original ZIP there first. Only summary counts and rates are published.
 
-## Source
+</details>
 
-Chen, D. (2015). [Online Retail](https://doi.org/10.24432/C5BW33), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Monthly cohorts and chart derived from the original transaction file.
+## 5. What I found
+
+Of the 4,338 shoppers, 968 first appeared too close to the end of the file to follow for 90 days. That left **3,370 shoppers**. Of those, **1,533 bought again within 90 days**.
+
+**1,533 ÷ 3,370 = 45.49%**, or about 45 out of every 100 shoppers.
+
+| Time to return | All buyers | Buyers with full period | Repeat buyers in that group | Repeat rate in that group |
+| --- | ---: | ---: | ---: | ---: |
+| 30 days | 18.72% | 4,086 | 778 | 19.04% |
+| 60 days | 33.56% | 3,741 | 1,314 | 35.12% |
+| 90 days | 42.21% | 3,370 | 1,533 | 45.49% |
+
+![The gap between the two ways of counting grows from 0.32 percentage points at 30 days to 3.28 points at 90 days.](results/chart.svg)
+
+**What should the shop report?** Show the 90-day rate alongside the number of shoppers who had the full 90 days. Mark newer shoppers as still being observed. The difference of 3.28 percentage points comes from changing who we count. It doesn't mean the shop improved customer loyalty.
+
+The file starts in December 2010, so a shopper's first recorded order could be a repeat visit from an earlier year. Seasonal buying habits may also differ across groups. A later refund doesn't erase a purchase from this count.
+
+[Compare the three periods](results/windows.csv) · [See counts by first purchase month](results/cohorts.csv) · [View the calculation summary](results/summary.json)
+
+## Data credit
+
+Chen, D. (2015). [Online Retail](https://doi.org/10.24432/C5BW33), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The tables and chart are derived from the original invoice lines.
