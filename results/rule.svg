@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 415" font-family="Arial, sans-serif" role="img">
+<title>Who counts? Start with 4,338 buyers</title>
+<rect x="0" y="0" width="900.00" height="415" rx="16" fill="#f5f8fa"/>
+<text x="32" y="44" font-size="25" fill="#122d40" font-weight="700" text-anchor="start">Who counts? Start with 4,338 buyers</text>
+<text x="32" y="77" font-size="18" fill="#455e71" font-weight="400" text-anchor="start">Was the first purchase on or before 10 Sep 2011? The file ends on 9 Dec 2011.</text>
+<path d="M450 94V110H230V135M450 110H670V135M230 208V236H125V258M230 236H335V258" fill="none" stroke="#93a6b5" stroke-width="2"/>
+<rect x="32" y="131" width="396.00" height="80" rx="10" fill="#d9f3eb"/>
+<text x="230" y="164" font-size="20" fill="#007360" font-weight="700" text-anchor="middle">Yes · 3,370 buyers</text>
+<text x="230" y="190" font-size="16" fill="#122d40" font-weight="400" text-anchor="middle">Check their next shopping day.</text>
+<rect x="472" y="131" width="396.00" height="80" rx="10" fill="#dfe6ec"/>
+<text x="670" y="164" font-size="20" fill="#122d40" font-weight="700" text-anchor="middle">No · 968 buyers</text>
+<text x="670" y="190" font-size="16" fill="#122d40" font-weight="400" text-anchor="middle">Set the whole group aside.</text>
+<rect x="31" y="256" width="188.00" height="76" rx="9" fill="#fff"/>
+<text x="125" y="288" font-size="23" fill="#007360" font-weight="700" text-anchor="middle">1,533</text>
+<text x="125" y="314" font-size="16" fill="#122d40" font-weight="400" text-anchor="middle">Repeated by day 90</text>
+<rect x="241" y="256" width="188.00" height="76" rx="9" fill="#fff"/>
+<text x="335" y="288" font-size="23" fill="#007360" font-weight="700" text-anchor="middle">1,837</text>
+<text x="335" y="314" font-size="16" fill="#122d40" font-weight="400" text-anchor="middle">No repeat by day 90</text>
+<text x="472" y="260" font-size="18" fill="#122d40" font-weight="700" text-anchor="start">298 already bought again.</text>
+<text x="472" y="289" font-size="16" fill="#455e71" font-weight="400" text-anchor="start">For 670 others, the answer is still unknown.</text>
+<text x="32" y="385" font-size="22" fill="#007360" font-weight="700" text-anchor="start">90-day repeat rate     1,533 ÷ 3,370 = 45.49%</text>
+</svg>

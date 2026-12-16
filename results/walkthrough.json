@@ -1,0 +1,490 @@
+{
+  "examples": [
+    {
+      "first": "2010-12-03",
+      "first_lines": 3,
+      "followup": 371,
+      "gap": 45,
+      "second": "2011-01-17",
+      "second_lines": 6
+    },
+    {
+      "first": "2011-02-04",
+      "first_lines": 3,
+      "followup": 308,
+      "gap": 90,
+      "second": "2011-05-05",
+      "second_lines": 15
+    },
+    {
+      "first": "2011-04-06",
+      "first_lines": 3,
+      "followup": 247,
+      "gap": 91,
+      "second": "2011-07-06",
+      "second_lines": 2
+    },
+    {
+      "first": "2011-12-02",
+      "first_lines": 4,
+      "followup": 7,
+      "gap": null,
+      "second": null,
+      "second_lines": 0
+    },
+    {
+      "first": "2011-11-10",
+      "first_lines": 3,
+      "followup": 29,
+      "gap": 6,
+      "second": "2011-11-16",
+      "second_lines": 1
+    }
+  ],
+  "excluded": {
+    "cancelled": 8905,
+    "missing_id": 135080,
+    "nonpositive_price": 40,
+    "nonpositive_quantity": 0
+  },
+  "windows": [
+    {
+      "cumulative": [
+        32,
+        57,
+        74,
+        102,
+        129,
+        162,
+        217,
+        260,
+        277,
+        307,
+        335,
+        355,
+        378,
+        414,
+        436,
+        451,
+        478,
+        490,
+        510,
+        531,
+        573,
+        589,
+        609,
+        622,
+        642,
+        658,
+        679,
+        723,
+        752,
+        778
+      ],
+      "cutoff": "2011-11-09",
+      "days": 30,
+      "months": [
+        {
+          "buyers": 885,
+          "eligible": 885,
+          "month": "2010-12",
+          "repeats": 270
+        },
+        {
+          "buyers": 417,
+          "eligible": 417,
+          "month": "2011-01",
+          "repeats": 74
+        },
+        {
+          "buyers": 380,
+          "eligible": 380,
+          "month": "2011-02",
+          "repeats": 52
+        },
+        {
+          "buyers": 452,
+          "eligible": 452,
+          "month": "2011-03",
+          "repeats": 56
+        },
+        {
+          "buyers": 300,
+          "eligible": 300,
+          "month": "2011-04",
+          "repeats": 45
+        },
+        {
+          "buyers": 284,
+          "eligible": 284,
+          "month": "2011-05",
+          "repeats": 35
+        },
+        {
+          "buyers": 242,
+          "eligible": 242,
+          "month": "2011-06",
+          "repeats": 35
+        },
+        {
+          "buyers": 188,
+          "eligible": 188,
+          "month": "2011-07",
+          "repeats": 34
+        },
+        {
+          "buyers": 169,
+          "eligible": 169,
+          "month": "2011-08",
+          "repeats": 21
+        },
+        {
+          "buyers": 299,
+          "eligible": 299,
+          "month": "2011-09",
+          "repeats": 50
+        },
+        {
+          "buyers": 358,
+          "eligible": 358,
+          "month": "2011-10",
+          "repeats": 78
+        },
+        {
+          "buyers": 323,
+          "eligible": 112,
+          "month": "2011-11",
+          "repeats": 28
+        },
+        {
+          "buyers": 41,
+          "eligible": 0,
+          "month": "2011-12",
+          "repeats": 0
+        }
+      ]
+    },
+    {
+      "cumulative": [
+        30,
+        51,
+        68,
+        93,
+        119,
+        151,
+        202,
+        242,
+        258,
+        287,
+        314,
+        329,
+        351,
+        382,
+        403,
+        416,
+        441,
+        452,
+        469,
+        485,
+        521,
+        535,
+        550,
+        560,
+        575,
+        587,
+        608,
+        648,
+        671,
+        696,
+        718,
+        740,
+        762,
+        782,
+        815,
+        839,
+        861,
+        877,
+        903,
+        927,
+        956,
+        992,
+        1012,
+        1038,
+        1056,
+        1072,
+        1083,
+        1101,
+        1129,
+        1152,
+        1165,
+        1181,
+        1192,
+        1204,
+        1223,
+        1248,
+        1268,
+        1283,
+        1296,
+        1314
+      ],
+      "cutoff": "2011-10-10",
+      "days": 60,
+      "months": [
+        {
+          "buyers": 885,
+          "eligible": 885,
+          "month": "2010-12",
+          "repeats": 434
+        },
+        {
+          "buyers": 417,
+          "eligible": 417,
+          "month": "2011-01",
+          "repeats": 145
+        },
+        {
+          "buyers": 380,
+          "eligible": 380,
+          "month": "2011-02",
+          "repeats": 113
+        },
+        {
+          "buyers": 452,
+          "eligible": 452,
+          "month": "2011-03",
+          "repeats": 113
+        },
+        {
+          "buyers": 300,
+          "eligible": 300,
+          "month": "2011-04",
+          "repeats": 103
+        },
+        {
+          "buyers": 284,
+          "eligible": 284,
+          "month": "2011-05",
+          "repeats": 75
+        },
+        {
+          "buyers": 242,
+          "eligible": 242,
+          "month": "2011-06",
+          "repeats": 63
+        },
+        {
+          "buyers": 188,
+          "eligible": 188,
+          "month": "2011-07",
+          "repeats": 61
+        },
+        {
+          "buyers": 169,
+          "eligible": 169,
+          "month": "2011-08",
+          "repeats": 48
+        },
+        {
+          "buyers": 299,
+          "eligible": 299,
+          "month": "2011-09",
+          "repeats": 116
+        },
+        {
+          "buyers": 358,
+          "eligible": 125,
+          "month": "2011-10",
+          "repeats": 43
+        },
+        {
+          "buyers": 323,
+          "eligible": 0,
+          "month": "2011-11",
+          "repeats": 0
+        },
+        {
+          "buyers": 41,
+          "eligible": 0,
+          "month": "2011-12",
+          "repeats": 0
+        }
+      ]
+    },
+    {
+      "cumulative": [
+        28,
+        47,
+        63,
+        88,
+        114,
+        144,
+        188,
+        225,
+        240,
+        266,
+        293,
+        307,
+        326,
+        353,
+        372,
+        385,
+        406,
+        417,
+        433,
+        445,
+        477,
+        489,
+        501,
+        511,
+        524,
+        536,
+        556,
+        591,
+        612,
+        635,
+        651,
+        673,
+        692,
+        708,
+        737,
+        756,
+        776,
+        789,
+        814,
+        837,
+        862,
+        894,
+        914,
+        936,
+        951,
+        963,
+        973,
+        990,
+        1014,
+        1035,
+        1047,
+        1062,
+        1072,
+        1083,
+        1096,
+        1120,
+        1136,
+        1150,
+        1162,
+        1179,
+        1188,
+        1203,
+        1222,
+        1239,
+        1249,
+        1260,
+        1267,
+        1280,
+        1290,
+        1312,
+        1327,
+        1336,
+        1347,
+        1356,
+        1371,
+        1382,
+        1400,
+        1411,
+        1418,
+        1423,
+        1435,
+        1446,
+        1461,
+        1474,
+        1487,
+        1498,
+        1507,
+        1516,
+        1526,
+        1533
+      ],
+      "cutoff": "2011-09-10",
+      "days": 90,
+      "months": [
+        {
+          "buyers": 885,
+          "eligible": 885,
+          "month": "2010-12",
+          "repeats": 512
+        },
+        {
+          "buyers": 417,
+          "eligible": 417,
+          "month": "2011-01",
+          "repeats": 197
+        },
+        {
+          "buyers": 380,
+          "eligible": 380,
+          "month": "2011-02",
+          "repeats": 163
+        },
+        {
+          "buyers": 452,
+          "eligible": 452,
+          "month": "2011-03",
+          "repeats": 175
+        },
+        {
+          "buyers": 300,
+          "eligible": 300,
+          "month": "2011-04",
+          "repeats": 122
+        },
+        {
+          "buyers": 284,
+          "eligible": 284,
+          "month": "2011-05",
+          "repeats": 94
+        },
+        {
+          "buyers": 242,
+          "eligible": 242,
+          "month": "2011-06",
+          "repeats": 90
+        },
+        {
+          "buyers": 188,
+          "eligible": 188,
+          "month": "2011-07",
+          "repeats": 75
+        },
+        {
+          "buyers": 169,
+          "eligible": 169,
+          "month": "2011-08",
+          "repeats": 75
+        },
+        {
+          "buyers": 299,
+          "eligible": 53,
+          "month": "2011-09",
+          "repeats": 30
+        },
+        {
+          "buyers": 358,
+          "eligible": 0,
+          "month": "2011-10",
+          "repeats": 0
+        },
+        {
+          "buyers": 323,
+          "eligible": 0,
+          "month": "2011-11",
+          "repeats": 0
+        },
+        {
+          "buyers": 41,
+          "eligible": 0,
+          "month": "2011-12",
+          "repeats": 0
+        }
+      ]
+    }
+  ]
+}

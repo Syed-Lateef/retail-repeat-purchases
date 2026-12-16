@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Arial, sans-serif" role="img">
+<title>How quickly did buyers come back?</title>
+<rect x="0" y="0" width="900.00" height="420" rx="16" fill="#f5f8fa"/>
+<text x="32" y="44" font-size="25" fill="#122d40" font-weight="700" text-anchor="start">How quickly did buyers come back?</text>
+<text x="32" y="76" font-size="17" fill="#455e71" font-weight="400" text-anchor="start">Follow the same 3,370 buyers. Each buyer counts once, on the first day they buy again.</text>
+<rect x="82" y="360" width="740.00" height="1" rx="0" fill="#dfe6ec"/>
+<text x="70" y="366" font-size="15" fill="#455e71" font-weight="400" text-anchor="end">0%</text>
+<rect x="82" y="310" width="740.00" height="1" rx="0" fill="#dfe6ec"/>
+<text x="70" y="316" font-size="15" fill="#455e71" font-weight="400" text-anchor="end">10%</text>
+<rect x="82" y="260" width="740.00" height="1" rx="0" fill="#dfe6ec"/>
+<text x="70" y="266" font-size="15" fill="#455e71" font-weight="400" text-anchor="end">20%</text>
+<rect x="82" y="210" width="740.00" height="1" rx="0" fill="#dfe6ec"/>
+<text x="70" y="216" font-size="15" fill="#455e71" font-weight="400" text-anchor="end">30%</text>
+<rect x="82" y="160" width="740.00" height="1" rx="0" fill="#dfe6ec"/>
+<text x="70" y="166" font-size="15" fill="#455e71" font-weight="400" text-anchor="end">40%</text>
+<rect x="82" y="110" width="740.00" height="1" rx="0" fill="#dfe6ec"/>
+<text x="70" y="116" font-size="15" fill="#455e71" font-weight="400" text-anchor="end">50%</text>
+<polyline points="82.00,360.00 90.22,355.85 98.44,353.03 106.67,350.65 114.89,346.94 123.11,343.09 131.33,338.64 139.56,332.11 147.78,326.62 156.00,324.39 164.22,320.53 172.44,316.53 180.67,314.45 188.89,311.63 197.11,307.63 205.33,304.81 213.56,302.88 221.78,299.76 230.00,298.13 238.22,295.76 246.44,293.98 254.67,289.23 262.89,287.45 271.11,285.67 279.33,284.18 287.56,282.26 295.78,280.47 304.00,277.51 312.22,272.31 320.44,269.20 328.67,265.79 336.89,263.41 345.11,260.15 353.33,257.33 361.56,254.96 369.78,250.65 378.00,247.83 386.22,244.87 394.44,242.94 402.67,239.23 410.89,235.82 419.11,232.11 427.33,227.36 435.56,224.39 443.78,221.13 452.00,218.90 460.22,217.12 468.44,215.64 476.67,213.12 484.89,209.55 493.11,206.44 501.33,204.66 509.56,202.43 517.78,200.95 526.00,199.32 534.22,197.39 542.44,193.83 550.67,191.45 558.89,189.38 567.11,187.60 575.33,185.07 583.56,183.74 591.78,181.51 600.00,178.69 608.22,176.17 616.44,174.69 624.67,173.06 632.89,172.02 641.11,170.09 649.33,168.61 657.56,165.34 665.78,163.12 674.00,161.78 682.22,160.15 690.44,158.81 698.67,156.59 706.89,154.96 715.11,152.28 723.33,150.65 731.56,149.61 739.78,148.87 748.00,147.09 756.22,145.46 764.44,143.23 772.67,141.31 780.89,139.38 789.11,137.74 797.33,136.41 805.56,135.07 813.78,133.59 822.00,132.55" stroke="#007360" stroke-width="4" fill="none"/>
+<text x="82.0" y="389" font-size="16" fill="#455e71" font-weight="400" text-anchor="middle">Day 0</text>
+<circle cx="82.0" cy="360.0" r="6" fill="#007360"/>
+<text x="328.66666666666663" y="389" font-size="16" fill="#455e71" font-weight="400" text-anchor="middle">Day 30</text>
+<circle cx="328.66666666666663" cy="265.78635014836794" r="6" fill="#007360"/>
+<text x="328.66666666666663" y="249.78635014836794" font-size="16" fill="#007360" font-weight="700" text-anchor="middle">635 · 18.84%</text>
+<text x="575.3333333333333" y="389" font-size="16" fill="#455e71" font-weight="400" text-anchor="middle">Day 60</text>
+<circle cx="575.3333333333333" cy="185.0741839762611" r="6" fill="#007360"/>
+<text x="575.3333333333333" y="169.0741839762611" font-size="16" fill="#007360" font-weight="700" text-anchor="middle">1,179 · 34.99%</text>
+<text x="822.0" y="389" font-size="16" fill="#455e71" font-weight="400" text-anchor="middle">Day 90</text>
+<circle cx="822.0" cy="132.5519287833828" r="6" fill="#007360"/>
+<text x="822.0" y="116.5519287833828" font-size="16" fill="#007360" font-weight="700" text-anchor="middle">1,533 · 45.49%</text>
+</svg>

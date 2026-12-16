@@ -1,8 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img">
-<title>How many buyers came back?</title><desc>Second purchase on a later date · share of identified buyers</desc>
-<rect width="800" height="400" fill="#f4f7fc" rx="20"/>
-<g font-family="Arial, sans-serif" fill="#16233f">
-<text x="40" y="54" font-size="26" font-weight="bold">How many buyers came back?</text>
-<text x="40" y="86" font-size="17" fill="#51617c">Second purchase on a later date · share of identified buyers</text>
-<rect x="104" y="256" width="68" height="65" rx="5" fill="#93a4c4"/><text x="138" y="246" font-size="17" text-anchor="middle">18.7%</text><rect x="178" y="255" width="68" height="66" rx="5" fill="#2853e3"/><text x="212" y="245" font-size="17" text-anchor="middle">19.0%</text><text x="175" y="355" font-size="18" text-anchor="middle">30 days</text><rect x="329" y="205" width="68" height="116" rx="5" fill="#93a4c4"/><text x="363" y="195" font-size="17" text-anchor="middle">33.6%</text><rect x="403" y="200" width="68" height="121" rx="5" fill="#2853e3"/><text x="437" y="190" font-size="17" text-anchor="middle">35.1%</text><text x="400" y="355" font-size="18" text-anchor="middle">60 days</text><rect x="554" y="175" width="68" height="146" rx="5" fill="#93a4c4"/><text x="588" y="165" font-size="17" text-anchor="middle">42.2%</text><rect x="628" y="164" width="68" height="157" rx="5" fill="#2853e3"/><text x="662" y="154" font-size="17" text-anchor="middle">45.5%</text><text x="625" y="355" font-size="18" text-anchor="middle">90 days</text><rect x="40" y="111" width="14" height="14" rx="3" fill="#93a4c4"/><text x="62" y="124" font-size="16">All buyers</text><rect x="210" y="111" width="14" height="14" rx="3" fill="#2853e3"/><text x="232" y="124" font-size="16">Full follow-up available</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 275" font-family="Arial, sans-serif" role="img">
+<title>Who bought again within 90 days?</title>
+<rect x="0" y="0" width="900.00" height="275" rx="16" fill="#f5f8fa"/>
+<text x="32" y="44" font-size="25" fill="#122d40" font-weight="700" text-anchor="start">Who bought again within 90 days?</text>
+<text x="32" y="75" font-size="17" fill="#455e71" font-weight="400" text-anchor="start">Each grey track represents 100% of the group. The dark part shows who bought again.</text>
+<text x="32" y="119" font-size="18" fill="#122d40" font-weight="700" text-anchor="start">All identified buyers, including late starters</text>
+<text x="868" y="119" font-size="19" fill="#536a83" font-weight="700" text-anchor="end">1,831 of 4,338   ·   42.21%</text>
+<rect x="32" y="132" width="836.00" height="23" rx="5" fill="#dfe6ec"/>
+<rect x="32" y="132" width="352.86" height="23" rx="5" fill="#536a83"/>
+<text x="32" y="208" font-size="18" fill="#122d40" font-weight="700" text-anchor="start">Only buyers with 90 days of records available</text>
+<text x="868" y="208" font-size="19" fill="#007360" font-weight="700" text-anchor="end">1,533 of 3,370   ·   45.49%</text>
+<rect x="32" y="221" width="836.00" height="23" rx="5" fill="#dfe6ec"/>
+<rect x="32" y="221" width="380.29" height="23" rx="5" fill="#007360"/>
+</svg>
